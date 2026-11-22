@@ -324,7 +324,7 @@ export default function StaffPage() {
           {/* Toggle Khai Trương 10K */}
           <div className="glass-panel" style={{
             marginBottom: '1.2rem', padding: '0.8rem 1.2rem', display: 'flex', alignItems: 'center',
-            justifyContent: 'space-between', background: isPromo10k ? 'linear-gradient(90deg, #d35400 0%, #e67e22 100%)' : 'rgba(255,255,255,0.06)',
+            justifyContent: 'space-between',            background: isPromo10k ? 'rgba(16, 185, 129, 0.15)' : 'rgba(255,255,255,0.06)',
             borderRadius: '14px', border: isPromo10k ? '1px solid #f39c12' : '1px solid var(--glass-border)',
             transition: 'all 0.3s ease', cursor: 'pointer'
           }} onClick={() => setIsPromo10k(!isPromo10k)}>
@@ -403,7 +403,7 @@ export default function StaffPage() {
                       <div style={{ minWidth: '80px', textAlign: 'right', fontWeight: 'bold', color: '#10b981' }}>{fmtVND(l.price * l.qty)}</div>
                     </div>
                   ))}
-                  <div style={{ borderTop: '1px dashed var(--glass-border)', margin: '12px 0', paddingTop: '12px' }}>
+                  <div style={{  margin: '12px 0', paddingTop: '12px' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '1.2rem', fontWeight: 'bold' }}>
                       <span>Tổng tiền</span><span style={{ color: '#10b981' }}>{fmtVND(total)}</span>
                     </div>
@@ -455,7 +455,7 @@ export default function StaffPage() {
               <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.9rem' }}>
                   <thead>
-                    <tr style={{ borderBottom: '1px solid var(--glass-border)', textAlign: 'left' }}>
+                    <tr style={{  textAlign: 'left' }}>
                       <th style={{ padding: '8px' }}>Mã đơn</th>
                       <th style={{ padding: '8px' }}>Món</th>
                       <th style={{ padding: '8px' }}>Thanh toán</th>
@@ -465,7 +465,7 @@ export default function StaffPage() {
                   </thead>
                   <tbody>
                     {recentOrders.map(o => (
-                      <tr key={o.id} style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
+                      <tr key={o.id} style={{ background: 'rgba(255,255,0.05)' }}>
                         <td style={{ padding: '8px', fontWeight: 'bold' }}>{o.id}</td>
                         <td style={{ padding: '8px' }}>
                           {o.lines ? o.lines.map((i: any) => i.name + ' x' + i.qty).join(', ') : ''}
@@ -525,7 +525,7 @@ export default function StaffPage() {
                   value={offData.reason} onChange={e => setOffData({ ...offData, reason: e.target.value })} required />
               </div>
               <button type="submit" disabled={isSubmitting} className="btn-primary"
-                style={{ background: "linear-gradient(135deg, #e74c3c 0%, #c0392b 100%)", padding: "0.8rem", fontSize: "1rem", fontWeight: "bold" }}>
+                style={{                background: '#10b981', padding: "0.8rem", fontSize: "1rem", fontWeight: "bold" }}>
                 🚀 Gửi Báo Cáo Xin Nghỉ (Off Ca)
               </button>
             </form>
@@ -550,10 +550,10 @@ export default function StaffPage() {
 
         {tab === 'report' && (
           <div className="glass-panel" style={{ maxWidth: '600px', margin: '0 auto' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem', borderBottom: '1px solid var(--glass-border)', paddingBottom: '0.8rem' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem',  paddingBottom: '0.8rem' }}>
               <h2 style={{ color: '#f39c12', margin: 0 }}>📋 Báo Cáo Cuối Ca</h2>
               <button type="button" onClick={handleSendSummary} disabled={isSubmitting} className="btn-primary"
-                style={{ background: 'linear-gradient(135deg, #00b09b 0%, #96c93d 100%)', padding: '0.5rem 1rem', fontSize: '0.85rem', fontWeight: 'bold' }}>
+                style={{                background: '#10b981', padding: '0.5rem 1rem', fontSize: '0.85rem', fontWeight: 'bold' }}>
                 🚀 Gửi Tổng Hợp Nhanh (Telegram)
               </button>
             </div>
@@ -577,7 +577,7 @@ export default function StaffPage() {
                 </div>
               </div>
               <button type="button" onClick={handleAutoFillReport}
-                style={{ background: 'linear-gradient(90deg, #10b981 0%, #059669 100%)', color: '#fff', border: 'none', padding: '8px 12px', borderRadius: '8px', cursor: 'pointer', fontSize: '0.85rem', fontWeight: 'bold', width: '100%' }}>
+                style={{                background: '#10b981', color: '#fff', border: 'none', padding: '8px 12px', borderRadius: '8px', cursor: 'pointer', fontSize: '0.85rem', fontWeight: 'bold', width: '100%' }}>
                 ⚡ TỰ ĐIỀN CHÍNH XÁC DOANH THU & TIỀN MẶT & CHUYỂN KHOẢN CA NÀY
               </button>
             </div>
@@ -598,7 +598,7 @@ export default function StaffPage() {
         )}
         {tab === 'recipes' && (
           <div className="glass-panel">
-            <h2 style={{ color: '#27ae60', borderBottom: '2px solid #2ecc71', paddingBottom: '0.5rem', margin: '2rem 0 1rem' }}>
+            <h2 style={{ color: '#27ae60',  paddingBottom: '0.5rem', margin: '2rem 0 1rem' }}>
               🥤 Công Thức Pha Chế — Nước Ép Trái Cây Tươi
             </h2>
             <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', background: 'rgba(255,255,255,0.85)', color: '#333' }}>

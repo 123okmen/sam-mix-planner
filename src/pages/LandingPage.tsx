@@ -34,7 +34,7 @@ export default function LandingPage() {
         </div>
 
         {/* Khối Câu chuyện thương hiệu */}
-        <div className="about-section">
+        <div className="about-section reveal">
           <h3 
             onClick={() => setIsAboutOpen(!isAboutOpen)}
             style={{ cursor: 'pointer', display: 'flex', justifyContent: 'space-between', alignItems: 'center', margin: 0 }}
@@ -61,7 +61,7 @@ export default function LandingPage() {
         <div className="columns-grid">
           
           {/* CỘT 1: NƯỚC SÂM THẢO MỘC */}
-          <div className="column col-sam">
+          <div className="column col-sam reveal">
             <div className="col-title">
               <span className="col-icon">🌿</span>
               <span>NƯỚC SÂM THẢO MỘC</span>
@@ -105,7 +105,7 @@ export default function LandingPage() {
           </div>
 
           {/* CỘT 2: BÁNH BAO KẸP (TAI BAO ĐÀI LOAN) */}
-          <div className="column col-bbk">
+          <div className="column col-bbk reveal">
             <div className="col-title">
               <span className="col-icon">🥟</span>
               <span>BÁNH BAO KẸP (TAI BAO)</span>
@@ -184,7 +184,7 @@ export default function LandingPage() {
           </div>
 
           {/* CỘT 3: CÀ PHÊ PHIN & TRÀ */}
-          <div className="column col-coffee">
+          <div className="column col-coffee reveal">
             <div className="col-title">
               <span className="col-icon">☕</span>
               <span>CÀ PHÊ PHIN & TRÀ</span>
@@ -227,7 +227,7 @@ export default function LandingPage() {
           </div>
 
           {/* CỘT 4: NƯỚC ÉP TRÁI CÂY TƯƠI */}
-          <div className="column col-ep">
+          <div className="column col-ep reveal">
             <div className="col-title">
               <span className="col-icon">🍊</span>
               <span>NƯỚC ÉP TRÁI CÂY TƯƠI</span>
@@ -327,7 +327,7 @@ export default function LandingPage() {
           </div>
 
           {/* CỘT 5: ĐỒ ĂN VẶT & MÓN NÓNG */}
-          <div className="column col-food">
+          <div className="column col-food reveal">
             <div className="col-title">
               <span className="col-icon">🍢</span>
               <span>ĐỒ ĂN VẶT & MÓN NÓNG</span>
@@ -419,7 +419,7 @@ export default function LandingPage() {
         </div>
 
         {/* Khối Thông tin địa chỉ & Bản đồ Google Maps */}
-        <div className="location-section">
+        <div className="location-section reveal">
           <h3 className="location-title">📍 Bản Đồ & Chỉ Đường Đến Quán</h3>
           <p style={{ marginBottom: '15px' }}>
             <a 
@@ -440,7 +440,7 @@ export default function LandingPage() {
         </div>
 
         {/* Footer */}
-        <div className="landing-footer">
+        <div className="landing-footer reveal">
           📍 Địa chỉ: Chung cư Conic Garden, Khu dân cư Conic, Bình Hưng, Bình Chánh &nbsp;|&nbsp; 
           ⏰ Giờ mở cửa: Ca Sáng 07:30 - 12:30 • Ca Chiều Tối 13:00 - 21:00 &nbsp;|&nbsp; 
           🍃 100% Nguyên liệu tươi sạch tự nhiên

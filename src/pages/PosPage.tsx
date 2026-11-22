@@ -113,7 +113,7 @@ export default function PosPage() {
                   border: '1px solid rgba(255,255,255,0.1)',
                   fontWeight: 700,
                   cursor: 'pointer',
-                  background: shift === 'sang' ? '#059669' : 'rgba(255,255,255,0.06)',
+                  background: shift === 'sang' ? '#059669' : '#272727',
                   color: '#fff'
                 }}>
                 🌅 Ca Sáng (7h30-12h30)
@@ -128,7 +128,7 @@ export default function PosPage() {
                   border: '1px solid rgba(255,255,255,0.1)',
                   fontWeight: 700,
                   cursor: 'pointer',
-                  background: shift === 'chieu' ? '#d97706' : 'rgba(255,255,255,0.06)',
+                  background: shift === 'chieu' ? '#d97706' : '#272727',
                   color: '#fff'
                 }}>
                 🌆 Ca Chiều Tối (13h-21h)
@@ -425,7 +425,7 @@ export default function PosPage() {
                       width: '100%', 
                       padding: '0.75rem', 
                       borderRadius: '10px', 
-                      background: 'linear-gradient(135deg, #10b981, #059669)',
+                      background: '#10b981',
                       border: 'none',
                       color: '#fff',
                       fontWeight: 800,
@@ -468,7 +468,7 @@ export default function PosPage() {
                 </thead>
                 <tbody>
                   {todayOrders.slice().reverse().map(o => (
-                    <tr key={o.id} style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
+                    <tr key={o.id} style={{ background: 'rgba(255,255,0.05)' }}>
                       <td style={{ padding: '8px', fontWeight: 'bold' }}>{o.id}</td>
                       <td style={{ padding: '8px', color: 'var(--text-secondary)' }}>{fmtTime(o.time)}</td>
                       <td style={{ padding: '8px' }}>{o.staff}</td>

@@ -24,6 +24,33 @@ export default function App() {
 
   const [activeTab, setActiveTab] = useState<'landing' | 'pos' | 'staff' | 'planner'>(getTabFromUrl);
 
+  // Intersection Observer for scroll reveal
+  useEffect(() => {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('reveal-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    const updateObservers = () => {
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    };
+
+    // Initial check
+    updateObservers();
+    
+    // Check when tab changes
+    const timeout = setTimeout(updateObservers, 300);
+
+    return () => {
+      observer.disconnect();
+      clearTimeout(timeout);
+    };
+  }, [activeTab]);
+
   // Listen to Hash change in URL
   useEffect(() => {
     const handleHashChange = () => {

@@ -377,7 +377,7 @@ export default function RecipePage() {
 
         {/* TAB NHẬP MÓN (ORDER POS ENTRY) */}
         <div className="glass-panel" style={{ padding: '1.5rem', borderRadius: '12px', background: 'rgba(255,255,255,0.95)', color: '#333', marginBottom: '2rem', boxShadow: '0 4px 15px rgba(0,0,0,0.1)' }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '10px', marginBottom: '1rem', borderBottom: '2px solid #27ae60', paddingBottom: '0.8rem' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '10px', marginBottom: '1rem',  paddingBottom: '0.8rem' }}>
             <h2 style={{ color: '#1e7145', margin: 0, fontSize: '1.4rem' }}>
               🛒 Tab Nhập Món {editingOrderId ? <span style={{ color: '#e67e22', fontSize: '1rem' }}>(Đang sửa Đơn #{editingOrderId})</span> : ''}
             </h2>
@@ -572,7 +572,7 @@ export default function RecipePage() {
 
         {/* Recipe Table Section */}
         <div className="glass-panel" style={{ padding: '1.5rem', borderRadius: '12px', background: 'rgba(255,255,255,0.9)', color: '#333' }}>
-          <h2 style={{ color: '#d35400', borderBottom: '2px solid #e67e22', paddingBottom: '0.5rem', marginBottom: '1rem', fontSize: '1.3rem' }}>🍹 SOP Pha Chế Nước Ép & Nước Sâm</h2>
+          <h2 style={{ color: '#d35400',  paddingBottom: '0.5rem', marginBottom: '1rem', fontSize: '1.3rem' }}>🍹 SOP Pha Chế Nước Ép & Nước Sâm</h2>
           
           <div style={{ marginBottom: '1.5rem', padding: '1rem', background: '#eef9f5', borderRadius: '8px', borderLeft: '4px solid #10b981' }}>
             <h3 style={{ margin: '0 0 6px 0', color: '#047857', fontSize: '1.05rem' }}>🍵 1. Nước Sâm Mix (Nấu Sẵn & Rót Bình/Ly)</h3>
