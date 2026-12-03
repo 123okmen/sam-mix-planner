@@ -857,7 +857,9 @@
   .ft-food-body { padding: 10px; }
   .ft-food-name { font-size: 13.5px; }
   .ft-food-note { font-size: 11.5px; }
-  .ft-btn-add { min-height: 44px; padding: 0 12px; }
+  .ft-food-actions { flex-direction: column; align-items: stretch; gap: 6px; }
+  .ft-btn-add { min-height: 44px; width: 100%; padding: 0 10px; white-space: nowrap; }
+  .ft-inline-qty { width: 100%; justify-content: space-between; }
   .ft-search { width: 100%; }
   .ft-location-card { grid-template-columns: 1fr; padding: 20px; }
   .ft-floating-bag { left: 14px; right: 14px; justify-content: space-between; }
