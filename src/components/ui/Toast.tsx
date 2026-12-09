@@ -14,10 +14,10 @@ export default function Toast({ message, type, onClose, duration = 3000 }: Toast
   }, [duration, onClose]);
 
   const colors = {
-    success: { bg: '#10b981', icon: '✓' },
-    error: { bg: '#ef4444', icon: '✕' },
-    info: { bg: '#3b82f6', icon: 'ℹ' },
-    warning: { bg: '#f59e0b', icon: '⚠' }
+    success: { bg: '#15663b', icon: 'OK' },
+    error: { bg: '#991b1b', icon: '!' },
+    info: { bg: '#1e40af', icon: 'i' },
+    warning: { bg: '#9a3412', icon: '!' }
   };
 
   const color = colors[type];

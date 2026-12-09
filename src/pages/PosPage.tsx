@@ -4,12 +4,12 @@ import { MENU, getOrders, saveOrder, syncOrder, getShift, fmtVND, fmtTime, getIt
 import type { Order, OrderLine, Category } from '../lib/store';
 
 const CATEGORY_HEADERS: Record<Category, { title: string; color: string; emoji: string }> = {
-  sam: { title: 'Nước Sâm Thảo Mộc', color: '#10b981', emoji: '🌿' },
-  bbk: { title: 'Bánh Bao Kẹp (Tai Bao)', color: '#f59e0b', emoji: '🥟' },
-  coffee: { title: 'Cà Phê Phin & Trà', color: '#8b5cf6', emoji: '☕' },
-  ep: { title: 'Nước Ép Trái Cây Tươi', color: '#06b6d4', emoji: '🥤' },
-  food: { title: 'Đồ Ăn Vặt & Món Nóng', color: '#ef4444', emoji: '🍢' },
-  app: { title: 'Đơn App Online (Shopee / Grab)', color: '#f97316', emoji: '🛵' }
+  sam: { title: 'Nước Sâm Thảo Mộc', color: '#4ade80', emoji: '01' },
+  bbk: { title: 'Bánh Bao Kẹp (Tai Bao)', color: '#fbbf24', emoji: '02' },
+  coffee: { title: 'Cà Phê Phin & Trà', color: '#c4b5fd', emoji: '03' },
+  ep: { title: 'Nước Ép Trái Cây Tươi', color: '#67e8f9', emoji: '04' },
+  food: { title: 'Đồ Ăn Vặt & Món Nóng', color: '#fca5a5', emoji: '05' },
+  app: { title: 'Đơn App Online (Shopee / Grab)', color: '#fdba74', emoji: '06' }
 };
 
 export default function PosPage() {
@@ -75,7 +75,7 @@ export default function PosPage() {
     setOrders(getOrders());
     setCart([]);
     setCash('');
-    setToast(ok ? '✅ Đã lưu và đồng bộ Google Sheets thành công!' : '⚠️ Đã lưu đơn cục bộ (Sẽ tự đồng bộ lại khi có mạng)');
+    setToast(ok ? 'Đã lưu và đồng bộ Google Sheets thành công.' : 'Đã lưu đơn cục bộ (sẽ tự đồng bộ khi có mạng).');
     setTimeout(() => setToast(''), 4000);
   };
 
@@ -302,7 +302,7 @@ export default function PosPage() {
           {/* Cột giỏ hàng & thanh toán */}
           <div className="glass-panel" style={{ alignSelf: 'start', position: 'sticky', top: '70px', padding: '1rem' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '0.65rem', marginBottom: '0.85rem' }}>
-              <h2 style={{ margin: 0, color: '#f59e0b', fontSize: '1.15rem' }}>🛒 Đơn hàng</h2>
+              <h2 style={{ margin: 0, color: '#fbbf24', fontSize: '1.15rem' }}>Đơn hàng</h2>
               {cart.length > 0 && (
                 <button 
                   type="button"
@@ -315,7 +315,7 @@ export default function PosPage() {
 
             {cart.length === 0 ? (
               <p style={{ color: 'var(--text-secondary)', textAlign: 'center', padding: '2rem 0', fontSize: '0.88rem' }}>
-                👉 Bấm vào món bên trái để thêm vào đơn
+                Bấm vào món bên trái để thêm vào đơn
               </p>
             ) : (
               <>
@@ -486,7 +486,7 @@ export default function PosPage() {
                       </td>
                       <td style={{ padding: '8px', fontSize: '0.78rem' }}>{o.lines.map(l => l.name + ' x' + l.qty).join(', ')}</td>
                       <td style={{ padding: '8px', textAlign: 'right', fontWeight: 800, color: '#10b981' }}>{fmtVND(o.total)}</td>
-                      <td style={{ padding: '8px', textAlign: 'center' }}>{o.synced ? '✅' : '⏳'}</td>
+                      <td style={{ padding: '8px', textAlign: 'center' }}>{o.synced ? 'Đã đồng bộ' : 'Chờ đồng bộ'}</td>
                     </tr>
                   ))}
                 </tbody>

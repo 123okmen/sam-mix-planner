@@ -3,6 +3,7 @@ import LandingPage from './pages/LandingPage';
 import PosPage from './pages/PosPage';
 import StaffPage from './pages/StaffPage';
 import PlannerPage from './pages/PlannerPage';
+import { IconLeaf, IconHome, IconMonitor, IconUsers, IconChart } from './components/Icons';
 import './App.css';
 
 export default function App() {
@@ -24,34 +25,6 @@ export default function App() {
 
   const [activeTab, setActiveTab] = useState<'landing' | 'pos' | 'staff' | 'planner'>(getTabFromUrl);
 
-  // Intersection Observer for scroll reveal
-  useEffect(() => {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('reveal-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1 });
-
-    const updateObservers = () => {
-      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-    };
-
-    // Initial check
-    updateObservers();
-    
-    // Check when tab changes
-    const timeout = setTimeout(updateObservers, 300);
-
-    return () => {
-      observer.disconnect();
-      clearTimeout(timeout);
-    };
-  }, [activeTab]);
-
-  // Listen to Hash change in URL
   useEffect(() => {
     const handleHashChange = () => {
       setActiveTab(getTabFromUrl());
@@ -73,42 +46,50 @@ export default function App() {
     <div className="app-container">
       <header className="app-header">
         <div className="header-content">
-          <div className="brand" onClick={() => changeTab('landing')}>
-            <span className="brand-icon">🌿</span>
+          <button type="button" className="brand" onClick={() => changeTab('landing')}>
+            <span className="brand-icon"><IconLeaf size={20} /></span>
             <div>
               <div className="brand-title">SÂM MIX HEALTHY</div>
               <div className="brand-subtitle">
                 {isShareholderOnly 
-                  ? '📊 Cổng Thông Tin Báo Cáo Doanh Thu Cổ Đông' 
+                  ? 'Cổng Thông Tin Báo Cáo Doanh Thu Cổ Đông' 
                   : 'Nước Sâm Thảo Mộc · Bánh Bao Kẹp Tai Bao · Nước Ép Tươi · KDC Conic'}
               </div>
             </div>
-          </div>
+          </button>
 
-          <nav className="nav-tabs">
-            <button 
+          <nav className="nav-tabs" aria-label="Điều hướng chính">
+            <button
+              type="button"
               className={activeTab === 'landing' ? 'nav-tab active' : 'nav-tab'}
               onClick={() => changeTab('landing')}
             >
-              🏠 Thực Đơn (Khách)
+              <IconHome size={15} />
+              <span>Thực Đơn (Khách)</span>
             </button>
-            <button 
+            <button
+              type="button"
               className={activeTab === 'pos' ? 'nav-tab active' : 'nav-tab'}
               onClick={() => changeTab('pos')}
             >
-              💻 Bán Hàng (POS)
+              <IconMonitor size={15} />
+              <span>Bán Hàng (POS)</span>
             </button>
-            <button 
+            <button
+              type="button"
               className={activeTab === 'staff' ? 'nav-tab active' : 'nav-tab'}
               onClick={() => changeTab('staff')}
             >
-              👥 Nhân Viên / Ca
+              <IconUsers size={15} />
+              <span>Nhân Viên / Ca</span>
             </button>
-            <button 
+            <button
+              type="button"
               className={activeTab === 'planner' ? 'nav-tab active' : 'nav-tab'}
               onClick={() => changeTab('planner')}
             >
-              📊 Báo Cáo Doanh Thu
+              <IconChart size={15} />
+              <span>Báo Cáo Doanh Thu</span>
             </button>
           </nav>
         </div>
