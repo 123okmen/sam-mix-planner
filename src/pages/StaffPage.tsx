@@ -4,7 +4,7 @@ import LoginGate from '../components/LoginGate';
 import { MENU, saveOrder, deleteOrder, syncOrder, syncDeleteOrder, getShift, fmtVND } from '../lib/store';
 import type { Order, OrderLine } from '../lib/store';
 
-const API = '';
+const API = 'https://script.google.com/macros/s/AKfycbyETg2znWnDrNsgq3G2eB0IJxFeb_GdLKo5N68FkFlJVMvTzdt_M_C3YFzL7fcgiyY1/exec';
 
 export default function StaffPage() {
   

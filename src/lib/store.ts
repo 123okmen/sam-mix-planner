@@ -290,7 +290,7 @@ export interface Order {
 
 // URL Google Apps Script (đồng bộ check-in/check-out/báo cáo/đơn hàng)
 export const APP_SCRIPT_URL =
-  "";
+  "https://script.google.com/macros/s/AKfycbyETg2znWnDrNsgq3G2eB0IJxFeb_GdLKo5N68FkFlJVMvTzdt_M_C3YFzL7fcgiyY1/exec";
 
 const ORDERS_KEY = 'sammix_orders_v1';
 
