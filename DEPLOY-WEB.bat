@@ -22,7 +22,7 @@ echo.
 echo ============================================================
 echo ✅ DA PUBLISH WEBSITE MOI NHAT 100%% THANH CONG!
 echo 🌐 Link web GitHub Live: 
-echo    https://123okmen.github.io/sam-mix-planner/#/planner
+echo    #/planner
 echo ============================================================
 echo.
 pause

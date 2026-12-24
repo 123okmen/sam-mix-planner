@@ -10,7 +10,7 @@ console.log('============================================================');
 const distDir = path.join(__dirname, 'dist');
 
 // Rebuild project
-console.log('Biên dịch mã nguồn mới (Đã loại Khánh khỏi Lương NV, Đã chốt thanh toán ngày 05 hàng tháng)...');
+console.log('Biên dịch mã nguồn mới (Đã chốt thanh toán ngày 05 hàng tháng)...');
 try {
   execSync('npm run build', { cwd: __dirname, stdio: 'inherit' });
   console.log('✅ Biên dịch thành công!');

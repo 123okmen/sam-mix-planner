@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import LoginGate from '../components/LoginGate';
 
-const SHEET_CSV = 'https://docs.google.com/spreadsheets/d/1_0QCA-TeIsyDuilqh7rql7nnTnnxaQisKpuWObY0iMQ/gviz/tq?tqx=out:csv&sheet=Don%20hang';
+const SHEET_CSV = '';
 const fmtVND = (v: number) => (v || 0).toLocaleString('vi-VN') + ' đ';
 type Period = 'live' | '7d' | '30d' | 'month';
 type Row = { day: string; revenue: number; orders: number; items: number; cash: number };

@@ -37,7 +37,7 @@ const MENU_ITEMS = [
   { id: 'vu_heo_dau_bap', name: 'Vú Heo Đậu Bắp', originalPrice: 60000 },
 ];
 
-const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz-75MfvgUDcWexbQ6hJbyT42P3gVm5R6l585fnRMBC8sd_pMZyh9mJbMAa98HpsfAk/exec";
+const APPS_SCRIPT_URL = "";
 
 export default function RecipePage() {
   const [shiftStatus, setShiftStatus] = useState<string>('Chưa check-in');

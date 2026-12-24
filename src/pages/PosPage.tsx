@@ -378,7 +378,7 @@ export default function PosPage() {
                         fontWeight: 700,
                         cursor: 'pointer'
                       }}>
-                      📱 MBBank
+                      📱 Chuyển khoản QR
                     </button>
                     <button
                       type="button"

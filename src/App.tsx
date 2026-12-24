@@ -53,7 +53,7 @@ export default function App() {
               <div className="brand-subtitle">
                 {isShareholderOnly 
                   ? 'Cổng Thông Tin Báo Cáo Doanh Thu Cổ Đông' 
-                  : 'Nước Sâm Thảo Mộc · Bánh Bao Kẹp Tai Bao · Nước Ép Tươi · KDC Conic'}
+                  : 'Nước Sâm Thảo Mộc · Bánh Bao Kẹp Tai Bao · Nước Ép Tươi · Food Tour'}
               </div>
             </div>
           </button>

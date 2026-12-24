@@ -26,7 +26,7 @@ call npx gh-pages -d dist
 echo.
 echo ============================================================
 echo ✅ DA PUBLISH WEBSITE MOI NHAT 100%% THANH CONG!
-echo 🌐 Link web: https://123okmen.github.io/sam-mix-planner/?live=realtime#/planner
+echo 🌐 Link web: ?live=realtime#/planner
 echo ============================================================
 echo.
 pause

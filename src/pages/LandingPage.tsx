@@ -58,7 +58,7 @@ function resolveFoodImg(img: string): string {
 }
 
 const MAPS_URL =
-  'https://www.google.com/maps/place/Conic+Garden+A,+B%C3%ACnh+H%C6%B0ng,+H%E1%BB%93+Ch%C3%AD+Minh,+Vi%E1%BB%87t+Nam/@10.7178461,106.63765,17z';
+  '#';
 
 const PLACEHOLDER_QR =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Crect width='150' height='150' fill='%23ffffff'/%3E%3Crect x='14' y='14' width='36' height='36' fill='none' stroke='%23261b14' stroke-width='6'/%3E%3Crect x='24' y='24' width='16' height='16' fill='%23261b14'/%3E%3Crect x='100' y='14' width='36' height='36' fill='none' stroke='%23261b14' stroke-width='6'/%3E%3Crect x='110' y='24' width='16' height='16' fill='%23261b14'/%3E%3Crect x='14' y='100' width='36' height='36' fill='none' stroke='%23261b14' stroke-width='6'/%3E%3Crect x='24' y='110' width='16' height='16' fill='%23261b14'/%3E%3C/svg%3E";
@@ -159,7 +159,7 @@ const FOOD_TOUR_COMBOS = [
 ];
 
 const GALLERY_PHOTOS = [
-  { src: 'opt/dalat-hero.webp', cap: 'Góc Camping Đà Lạt giữa lòng KDC Conic' },
+  { src: 'opt/dalat-hero.webp', cap: 'Góc Camping Đà Lạt phong cách mộc mạc' },
   { src: 'opt/dalat-kiosk.webp', cap: 'Quầy pha chế Sâm Mix mộc mạc sạch sẽ' },
   { src: 'opt/dalat-camping.webp', cap: 'Bàn ghế xếp chill tối cùng hội bạn' },
   { src: 'opt/dalat-scene.webp', cap: 'Không gian thoáng mát, dễ ghé mua mang đi' },
@@ -240,7 +240,7 @@ export default function LandingPage() {
   const copyFoodOrder = () => {
     if (!cart.length) return;
     const lines = [
-      'ĐƠN ĐẶT MÓN — SÂM MIX FOOD TOUR (KDC CONIC):',
+      'ĐƠN ĐẶT MÓN — SÂM MIX FOOD TOUR (SÂM MIX):',
       ...cart.map((e, i) => `${i + 1}. ${e.item.name} × ${e.qty} — ${fmtVnd(e.item.price * e.qty)}`),
       orderNote.trim() ? `Ghi chú: ${orderNote.trim()}` : '',
       `Tổng cộng: ${fmtVnd(totalPrice)}`,
@@ -270,7 +270,7 @@ export default function LandingPage() {
           <div className="ft-hero-top-row">
             <span className="ft-live-pill">
               <span className="ft-dot" />
-              ĐANG MỞ CỬA · 07:30 – 21:00 · KDC CONIC
+              ĐANG MỞ CỬA · 07:30 – 21:00 · FOOD TOUR
             </span>
             <button
               type="button"
@@ -442,7 +442,7 @@ export default function LandingPage() {
         <div className="ft-container">
           <div className="ft-sec-head">
             <div>
-              <div className="ft-eyebrow">CHECK-IN GÓC CHILL KDC CONIC</div>
+              <div className="ft-eyebrow">CHECK-IN GÓC CHILL SÂM MIX</div>
               <h2 className="ft-sec-title">Không Gian Camping Mộc Mạc</h2>
             </div>
           </div>
@@ -464,7 +464,7 @@ export default function LandingPage() {
             <div className="ft-eyebrow">TRẠM DỪNG CHÂN SÂM MIX</div>
             <h2 className="ft-sec-title">Ghé Quán Ngồi Chill Hoặc Mua Mang Đi</h2>
             <p className="ft-loc-text">
-              <IconMapPin size={15} /> <strong>Chung cư Conic Garden A</strong>, Khu dân cư Conic, Bình Hưng, Bình Chánh, TP.HCM
+              <IconMapPin size={15} /> <strong>Trạm Sâm Mix</strong> · TP. Hồ Chí Minh
             </p>
             <p className="ft-loc-text">
               <IconClock size={15} /> <strong>Ca Sáng:</strong> 07:30 – 12:30 · <strong>Ca Chiều Tối:</strong> 13:00 – 21:00
